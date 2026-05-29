@@ -1,27 +1,78 @@
- I'm Ryan Weitz 
+# Hi, I'm Ryan Weitz 
 
-Software Developer & Cybersecurity Graduate from Port Elizabeth, South Africa.
+Software Developer, Cybersecurity Graduate, and IT Support Technician based in Port Elizabeth, South Africa.
 
-I build production-ready systems — not tutorial projects.
+I build real-world software solutions, secure systems, and production-ready applications that solve practical business problems.
+I hold an NQF Level 6 Diploma in Software Development & Cyber Security and a Microsoft Azure Data Fundamentals (DP-900) certification.
+My experience spans software development, cybersecurity, technical operations, cloud fundamentals, hosting administration, deployment preparation, and cross-platform application development.
 
-What I'm working on
-**AJ Transfers & Travels** — Live transportation booking platform with 
-payment integration, real-time admin workflows, and Google Maps fare 
-calculation. Built from scratch using Java/Spring Boot.
+I have worked on:
 
+* Production-ready transportation booking platforms
+* Cross-platform educational applications
+* Cybersecurity assessments and security testing
+* Website hosting and domain administration
+* Business email infrastructure and mailbox provisioning
+* API integrations and database-driven systems
+* Deployment preparation and technical operations
 
-Tech Stack
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux)
+## Current Project
 
-Live Project
-[ajtransfersandtravels.co.za](https://ajtransfersandtravels.co.za)
+### Brainy Bunch Academy
 
-Contact
+A cross-platform educational platform being developed for BLC Entertainment SA.
+
+Features include:
+
+* CAPS-aligned educational content
+* Interactive learning experiences
+* Gamified progression systems
+* Reward and achievement systems
+* Avatar customization
+* Educational runner-game mechanics
+* Cross-platform support (Android, Windows, iOS and tablets)
+
+## Featured Project
+
+### AJ Transfers & Travels
+
+Production transportation booking platform built for a live client.
+
+Key Features:
+
+* Secure booking workflows
+* Role-based administration
+* Google Maps fare calculations
+* Ozow payment integration
+* Booking management system
+* Customer and admin portals
+* PostgreSQL database architecture
+
+## Technical Stack
+
+**Languages**
+Java • C# • Python • SQL • JavaScript • PHP • Dart
+
+**Frameworks & Platforms**
+Spring Boot • ASP.NET Core • Flutter • Unity • Blender
+
+**Databases**
+PostgreSQL • Supabase • SQL Server
+
+**Cloud & Infrastructure**
+Microsoft Azure • Firebase • Linux • Windows • Hosting Administration • Domain Management
+
+**Cybersecurity**
+Kali Linux • Burp Suite • Wireshark • Nmap • Metasploit • SQLMap
+
+## Certifications
+
+* Microsoft Certified: Azure Data Fundamentals (DP-900)
+* NQF Level 6 Diploma: Software Development & Cyber Security
+
+## Contact Details
+
 - LinkedIn: linkedin.com/in/ryanweitz
 - Email: ryanweitz123@gmail.com
 - Contact Number: +27 658 801 095
+- Port elizabeth
